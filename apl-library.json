@@ -1,20 +1,20 @@
 {
-  "name": "blockmatrix",
-  "package": "blockmatrix",
-  "version": "1.0.0",
-  "title": "مكتبة blockmatrix للغة APL",
-  "description": "مكتبة blockmatrix للغة APL. كلمات عربية للغة APL تلف حزمة blockmatrix.",
-  "entry": "blockmatrix_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "blockmatrix"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "blockmatrix"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-blockmatrix"
+ "name": "blockmatrix",
+ "package": "blockmatrix",
+ "version": "1.0.0",
+ "title": "مكتبة blockmatrix للغة APL",
+ "description": "التعامل مع المصفوفات الكتلية بأسماء عربية: أبعاد الكتل، وتضييق النطاقات، ومصفوفات التغاير.",
+ "entry": "blockmatrix_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "blockmatrix"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "blockmatrix"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-blockmatrix"
 }
